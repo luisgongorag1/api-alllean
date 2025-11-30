@@ -1,4 +1,4 @@
-FROM node:18
+FROM node:20-alpine
 
 # Crea carpeta de trabajo
 WORKDIR /app
@@ -14,3 +14,4 @@ EXPOSE 3001
 
 # Comando para correr el servidor
 CMD ["node", "server.js"]
+
